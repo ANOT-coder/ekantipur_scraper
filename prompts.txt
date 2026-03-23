@@ -1,0 +1,11 @@
+Create a Playwright Python skeleton using sync_playwright to open a website and navigate pages.
+
+How do I use query_selector_all in Playwright to extract multiple article cards with class .category-inner-wrapper?
+
+How can I safely extract text from an element in Playwright and return None if the element is not found?
+
+Some images use lazy loading with data-src. How can I extract image URLs by checking both src and data-src attributes?
+
+How do I click a link in Playwright using visible text like "मनोरञ्जन"?
+
+How do I save scraped data into output.json using json.dump with ensure_ascii=False to preserve Nepali characters?

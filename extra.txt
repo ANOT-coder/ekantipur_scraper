@@ -1,0 +1,8 @@
+If you want to sound stronger in recording, say:
+
+“Initially some images were missing due to lazy loading, so I updated extraction to check both src and data-src attributes.”
+
+👉 This shows:
+
+Debugging ability ✅
+Real-world scraping awareness ✅
